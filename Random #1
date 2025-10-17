@@ -1,0 +1,21 @@
+def tax_calculator(income: float) -> float:
+    if (income <= 10000):
+        owed = income *.10
+        return (owed)
+    if ( income >= 10001 and income <= 30000):
+        tax_one = 10000 * .10
+        rest = income - 10000
+        tax_two = rest * .20
+        owed = tax_one + tax_two
+        return (owed)
+    if (income > 30000):
+        tax_one = 10000 * .10
+        total = income - 10000
+        tax_two = 20000 * .20
+        total = total - 20000
+        tax_three = total *.30
+        owed = tax_one + tax_two + tax_three
+        return (owed)
+print (tax_calculator(9000))
+print (tax_calculator(25000))
+print (tax_calculator(50000))
